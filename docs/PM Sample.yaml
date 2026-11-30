@@ -14,30 +14,30 @@ Paper Mario:
 
     # Items
     keysanity: True                         # Other options: False
-    shuffle_hidden_panels: False            # Other options: True
+    shuffle_hidden_panels: True            # Other options: True
     gear_shuffle_mode: full_shuffle         # Other options: gear_location_shuffle, vanilla
     trading_events: False                   # Other options: True
     koot_favors: vanilla                    # Other options: shuffle_rewards, full_shuffle
     koot_coins: False                       # Other options: True
-    overworld_coins: False                  # Other options: True
-    foliage_coins: False                    # Other options: True
-    coin_blocks: False                      # Other options: True
+    overworld_coins: True                  # Other options: True
+    foliage_coins: True                    # Other options: True
+    coin_blocks: True                      # Other options: True
     include_shops: True                     # Other options: False
     dojo: 0                                 # Other options: 0-5
-    partner_upgrades: vanilla               # Other options: super_block_locations, full_shuffle
-    letter_rewards: vanilla                 # Other options: vanilla_letter_chain, final_letter_chain_reward, full_shuffle
+    partner_upgrades: full_shuffle               # Other options: super_block_locations, full_shuffle
+    letter_rewards: full_shuffle                 # Other options: vanilla_letter_chain, final_letter_chain_reward, full_shuffle
     super_multi_blocks: Anywhere            # Other options: off, shuffle
     rowf_items: 5                           # Other options: 0-5
-    merlow_items: False                     # Other options: True
-    cheato_items: 6                         # Other options: 0 to 11
+    merlow_items: True                     # Other options: True
+    cheato_items: 11                         # Other options: 0 to 11
     local_consumables: 100                  # Other options: 0 to 100, percentage of consumables forced to your world
 
     # Partner
     partners: Full_Shuffle                  # Other options: Off, Partner_Locations
     partners_always_usable: False           # Other options: True
-    start_random_partners: False            # Other options: True
+    start_random_partners: True            # Other options: True
     start_partners: 1                       # Other options: 1-8; for random, use random-low, random-high, or random-range-#-#
-    start_with_goombario: True              # Other options: False
+    start_with_goombario: False              # Other options: False
     start_with_kooper: False                # Other options: True
     start_with_bombette: False              # Other options: True
     start_with_parakarry: False             # Other options: True
@@ -47,14 +47,14 @@ Paper Mario:
     start_with_lakilester: False            # Other options: True
 
     # Gameplay
-    badge_bp_shuffle: vanilla               # Other options: balanced_random, shuffled, fully_random
-    badge_fp_shuffle: vanilla               # Other options: balanced_random, shuffled, fully_random
-    partner_fp_shuffle: vanilla             # Other options: balanced_random, shuffled, fully_random
+    badge_bp_shuffle: fully_random               # Other options: balanced_random, shuffled, fully_random
+    badge_fp_shuffle: fully_random               # Other options: balanced_random, shuffled, fully_random
+    partner_fp_shuffle: fully_random             # Other options: balanced_random, shuffled, fully_random
     sp_shuffle: vanilla                     # Other options: balanced_random, shuffled, fully_random
     mystery_shuffle: vanilla                # Other options: random_pick, random_per_use
     formation_shuffle: False                # Other options: True
     random_puzzles: False                   # Other options: True
-    boss_shuffle: False                     # Other options: True (NYI)
+    boss_shuffle: True                     # Other options: True (NYI)
     blooper_damage_requirements: None       # Other options: Low, Medium, High
 
     # General Difficulty
@@ -136,29 +136,29 @@ Paper Mario:
     skip_epilogue: True                     # Other options: False
 
     # Cosmetics (see Options.py for settings with too many options to list here
-    mario_palette: Default                  # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
-    goombario_palette: Default              # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
-    kooper_palette: Default                 # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
-    bombette_palette: Default               # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
-    parakarry_palette: Default              # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
-    bow_palette: Default                    # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
-    watt_palette: Default                   # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
-    sushie_palette: Default                 # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
-    lakilester_palette: Default             # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
-    boss_palette: Default                   # Other options: random_pick, random_pick_no_vanilla, random_on_every_load
-    npc_palette: Default                    # Other options: random_pick, random_pick_no_vanilla, random_on_every_load
-    enemy_palette: Default                  # Other options: random_pick, random_pick_no_vanilla, random_on_every_load
-    hammer_palette: Default                 # Other options: random_pick, random_pick_no_vanilla, random_on_every_load
-    status_menu_palette: Default            # Other options: blue, green, teal, brown, purple, grey, random_pick, animated
-    coin_palette: Default                   # Other options: red, blue, purple, silver
+    mario_palette: random_pick_no_vanilla                  # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
+    goombario_palette: random_pick_no_vanilla            # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
+    kooper_palette: random_pick_no_vanilla                  # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
+    bombette_palette: random_pick_no_vanilla               # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
+    parakarry_palette: random_pick_no_vanilla              # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
+    bow_palette: random_pick_no_vanilla                    # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
+    watt_palette: random_pick_no_vanilla                    # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
+    sushie_palette: random_pick_no_vanilla                  # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
+    lakilester_palette: random_pick_no_vanilla              # Other options: [A lot of 'em], random_pick_no_vanilla, random_on_every_load
+    boss_palette: random_pick_no_vanilla                    # Other options: random_pick, random_pick_no_vanilla, random_on_every_load
+    npc_palette: random_pick_no_vanilla                     # Other options: random_pick, random_pick_no_vanilla, random_on_every_load
+    enemy_palette: random_pick_no_vanilla                   # Other options: random_pick, random_pick_no_vanilla, random_on_every_load
+    hammer_palette: random_pick_no_vanilla                  # Other options: random_pick, random_pick_no_vanilla, random_on_every_load
+    status_menu_palette: random_pick            # Other options: blue, green, teal, brown, purple, grey, random_pick, animated
+    coin_palette: purple                   # Other options: red, blue, purple, silver
     random_text: False                      # Other options: True
     roman_numerals: False                   # Other options: True
 
     # Audio
-    shuffle_music: Off                      # Other options: shuffle_by_mood, shuffle_by_type, full_shuffle
+    shuffle_music: full_shuffle                      # Other options: shuffle_by_mood, shuffle_by_type, full_shuffle
     shuffle_jingles: False                  # Other options: True
     random_pitch: False                     # Other options: True
     mute_danger_beeps: True                 # Other options: False
 description: Sample Paper Mario AP World YAML
 game: Paper Mario
-name: JKB
+name: ALPM
