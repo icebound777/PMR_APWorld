@@ -6,6 +6,7 @@
 
 * Item receiving
   * Fix issue where getting sent multiple `Magical Seeds` at the same time would result in only receiving the first one.
+  * Fix issue where using `send` or `getitem` commands to get more copies of a multi-key item (like `Fortress Key`, `Ruins Key`, `Magical Seed` etc.) than exist in the game would result in permanent error messages on the client side.
 
 ## 0.7.0
 
