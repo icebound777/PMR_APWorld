@@ -52,7 +52,7 @@ def get_receive_items_list(
             # magical seeds need to skip seed 1 if only 3 seeds
             # required, 1 and 2 if 2 seeds required, etc
             if item_id == item_table["Magical Seed"][2]:
-                repeat_id = min(
+                repeat_id += min(
                     4 - ctx.slot_data["magical_seeds"],
                     3 # maximum of 3 in case command used
                 )
