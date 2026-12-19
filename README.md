@@ -1,11 +1,12 @@
 # Paper Mario 64 AP World
-This is the AP World for Paper Mario 64 to be used in [Archipelago.](https://archipelago.gg/) It is in a playable, **alpha** state. Some things will work, some things will not. Things that do work might not work in a way that you would expect from a fully completed AP World. 
+
+This is the AP World for Paper Mario 64 to be used in [Archipelago.](https://archipelago.gg/) It is in a playable, **alpha** state. Some things will work, some things will not. Things that do work might not work in a way that you would expect from a fully completed AP World.
 
 Please report any issues you encounter in the dev-multiplayer channel in the Paper Mario Randomizer Discord or the Paper Mario thread in the Archipelago Discord's future game design forum. Be careful using different settings that may not be fully implemented yet, as it may result in unbeatable seeds, game crashes, or generation failures.
 
 ## Setup
 
-View the setup guide [here.](https://github.com/JKBSunshine/PMR_APWorld/blob/main/docs/setup_en.md) Along with general setup, it will include details on what settings should or should not be used. Before tweaking the base YAML, please refer to the setup guide to save yourself from trying a setting that isn't implemented.
+View the [setup guide here.](https://github.com/icebound777/PMR_APWorld/blob/main/docs/setup_en.md) Along with general setup, it will include details on what settings should or should not be used. Before tweaking the base YAML, please refer to the setup guide to save yourself from trying a setting that isn't implemented.
 
 ## Quick Notes
 

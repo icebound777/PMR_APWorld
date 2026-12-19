@@ -1,8 +1,15 @@
 # Changelog
 
+## next version
+
+### Other
+
+* Readme
+  * Update linked setup guide from JKB's outdated one to the current one.
+
 ## 0.7.1
 
-### Bugfixes/Corrections
+### Bugfixes/Corrections (0.7.1)
 
 * Item receiving
   * Fix issue where getting sent multiple `Magical Seeds` at the same time would result in only receiving the first one.
